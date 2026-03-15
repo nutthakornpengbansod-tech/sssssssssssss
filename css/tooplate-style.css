@@ -399,3 +399,20 @@ textarea {
     bottom: -25px;
   }
 }
+
+iframe {
+  
+  display: flex;
+  background-color:whitesmoke;
+  margin: 20px;
+  padding: 50px;
+  color: #c5c5e6;
+  flex: none;
+  position: relative;
+  box-shadow: #5b5bb2;
+  left: 160px;
+  width: 600px;
+  margin-top: 20px;
+ z-index: 1;
+ opacity: 3;
+}
