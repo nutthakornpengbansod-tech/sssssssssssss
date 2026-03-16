@@ -399,8 +399,7 @@ textarea {
     bottom: -25px;
   }
 }
-
-iframe {
+  /* iframe {
   
   display: flex;
   background-color:whitesmoke;
@@ -409,10 +408,60 @@ iframe {
   color: #c5c5e6;
   flex: none;
   position: relative;
-  box-shadow: #5b5bb2;
-  left: 160px;
+  box-shadow: 10px 10px 10px blue;
+  left: 150px;
   width: 600px;
   margin-top: 20px;
  z-index: 1;
  opacity: 3;
+ 
+} */
+
+ .card{
+  background: #9999cc;
+  border: 1px solid black;
+  box-shadow: 10px 10px 10px palevioletred;
+  overflow: hidden;
+  padding: 1rem;
+  display:grid ;
+  grid-template-columns: 1fr;
+  gap: .5rem;
+ }
+  .music{
+    border-radius: 5px;
+    width: 100%;
+  }
+  .card-music{
+    margin-bottom: 1rem;
+  }
+.card-write{
+  margin-bottom: 1rem;
+
+}
+.do-container-query{
+  container-type: inline-size;
+  margin: 0;
+}
+.card-wrap{
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 1rem;
+}
+@container (width<=900px) and (width>600px) {
+  .card-wrap{
+    grid-template-columns: 1fr;
+  }
+  .card{
+    grid-template-columns: 2fr 3fr;
+    align-items: center;
+    gap: 1.5rem;
+    
+  }
+  .card-music{
+    margin: 0;
+
+  }
+  .card-write{
+    margin: 0;
+  }
 }
